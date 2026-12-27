@@ -1,0 +1,11 @@
+{
+  "appId": "com.kamleshgamers.leveltroll3d",
+  "appName": "Level Troll 3D",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#1c0f09"
+  }
+}
